@@ -154,7 +154,7 @@ export default function App() {
   }
 
   return (
-    <div style={{ maxWidth: 640, margin: '0 auto', padding: '1.5rem' }}>
+    <div style={{ width: '100%', maxWidth: 640, margin: '0 auto', padding: 'clamp(0.75rem, 3vw, 1.5rem)' }}>
       <h1 style={{ marginTop: 0 }}>Plan My Education</h1>
       <p style={{ lineHeight: 1.6 }}>
         Ten questions → exploratory suggestions (KG → college framing). Not prescriptive life advice; talk with
@@ -175,7 +175,8 @@ export default function App() {
                 onClick={() => pick(o.label)}
                 style={{
                   textAlign: 'left',
-                  padding: '12px 14px',
+                  padding: '14px 16px',
+                  minHeight: 48,
                   borderRadius: 10,
                   border: '1px solid #fed7aa',
                   background: '#fff',
@@ -207,7 +208,7 @@ export default function App() {
           <button
             type="button"
             onClick={restart}
-            style={{ marginTop: 8, padding: '10px 16px', borderRadius: 8, border: 'none', background: '#ea580c', color: '#fff', cursor: 'pointer' }}
+            style={{ marginTop: 8, padding: '12px 18px', minHeight: 44, borderRadius: 8, border: 'none', background: '#ea580c', color: '#fff', cursor: 'pointer', fontSize: 16 }}
           >
             Start over
           </button>

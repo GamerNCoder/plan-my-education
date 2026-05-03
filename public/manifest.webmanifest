@@ -1,0 +1,9 @@
+{
+  "name": "Plan My Education",
+  "short_name": "EduPlan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffbeb",
+  "theme_color": "#ea580c",
+  "icons": [{ "src": "/vite.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

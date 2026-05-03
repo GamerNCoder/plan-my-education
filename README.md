@@ -13,6 +13,8 @@
 npm install && npm run dev
 ```
 
+**PWA manifest** + responsive wizard. **`MOBILE.md`** — moving rules to `src/lib/` for React Native.
+
 ## Extensions
 
 - Export PDF via `window.print()` styled page.
