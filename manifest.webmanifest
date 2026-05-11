@@ -1,0 +1,23 @@
+{
+  "name": "Plan My Education",
+  "short_name": "EduPlan",
+  "description": "Education planning wizard — PWA with offline shell after first visit.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "lang": "en",
+  "dir": "ltr",
+  "background_color": "#fffbeb",
+  "theme_color": "#ea580c",
+  "categories": ["education", "productivity"],
+  "icons": [{ "src": "/vite.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }],
+  "shortcuts": [
+    {
+      "name": "Continue plan",
+      "short_name": "Plan",
+      "url": "/",
+      "icons": [{ "src": "/vite.svg", "sizes": "any", "type": "image/svg+xml" }]
+    }
+  ]
+}
